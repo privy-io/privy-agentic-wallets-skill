@@ -146,6 +146,7 @@ POST /v1/wallets/{wallet_id}/rpc
 | Optimism | `eip155:10` |
 | Avalanche C-Chain | `eip155:43114` |
 | BNB Chain | `eip155:56` |
+| Radius | `eip155:723487` |
 | Solana Mainnet | `solana:mainnet` |
 | Solana Devnet | `solana:devnet` |
 
