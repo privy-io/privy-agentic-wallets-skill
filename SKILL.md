@@ -214,6 +214,7 @@ curl -X POST "https://api.privy.io/v1/wallets/<wallet_id>/rpc" \
 | Polygon | `ethereum` | `eip155:137` |
 | Arbitrum | `ethereum` | `eip155:42161` |
 | Optimism | `ethereum` | `eip155:10` |
+| Radius | `ethereum` | `eip155:723487` |
 | Solana | `solana` | `solana:mainnet` |
 
 Extended chains: `cosmos`, `stellar`, `sui`, `aptos`, `tron`, `bitcoin-segwit`, `near`, `ton`, `starknet`

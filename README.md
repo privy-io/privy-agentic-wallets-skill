@@ -161,6 +161,7 @@ privy/
 | Polygon | `ethereum` | `eip155:137` |
 | Arbitrum | `ethereum` | `eip155:42161` |
 | Optimism | `ethereum` | `eip155:10` |
+| Radius | `ethereum` | `eip155:723487` |
 | Solana | `solana` | `solana:mainnet` |
 
 Privy also supports: Cosmos, Stellar, Sui, Aptos, Tron, Bitcoin (SegWit), NEAR, TON, Starknet
