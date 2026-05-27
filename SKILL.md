@@ -82,12 +82,12 @@ If empty or not set, direct the user to [setup.md](references/setup.md) to:
 |--------|----------|--------|-------|
 | Create wallet | `/v1/wallets` | POST | ✅ |
 | List wallets | `/v1/wallets` | GET | ✅ |
-| Get wallet | `/v1/wallets/{id}` | GET | ✅ |
-| Send transaction | `/v1/wallets/{id}/rpc` | POST | ✅ |
+| Get wallet | `/v1/wallets/{wallet_id}` | GET | ✅ |
+| Send transaction | `/v1/wallets/{wallet_id}/rpc` | POST | ✅ |
 | Create policy | `/v1/policies` | POST | ✅ |
-| Get policy | `/v1/policies/{id}` | GET | ✅ |
-| **Delete policy** | `/v1/policies/{id}` | DELETE | ⚠️ Requires verbal confirmation |
-| **Delete rule** | `/v1/policies/{id}/rules/{rule_id}` | DELETE | ⚠️ Requires verbal confirmation |
+| Get policy | `/v1/policies/{policy_id}` | GET | ✅ |
+| **Delete policy** | `/v1/policies/{policy_id}` | DELETE | ⚠️ Requires verbal confirmation |
+| **Delete rule** | `/v1/policies/{policy_id}/rules/{rule_id}` | DELETE | ⚠️ Requires verbal confirmation |
 
 ## Authentication
 
@@ -181,6 +181,12 @@ curl -X POST "https://api.privy.io/v1/wallets/<wallet_id>/rpc" \
     }
   }'
 ```
+
+### 4. Handle Responses & Errors
+
+**⚠️ Always check HTTP status codes and JSON response bodies.**
+
+Do not assume success. If an error occurs (e.g., 400 Bad Request with `POLICY_VIOLATION`), halt execution, parse the JSON error body, and present the reason to the user. Do not proceed to the next step or retry blindly.
 
 ---
 

@@ -149,6 +149,8 @@ POST /v1/wallets/{wallet_id}/rpc
 | Solana Mainnet | `solana:mainnet` |
 | Solana Devnet | `solana:devnet` |
 
+*Note: For extended chains (e.g., cosmos, stellar, sui, aptos), ask the user for the specific CAIP-2 identifier or consult the official Privy documentation.*
+
 ## Transaction Options
 
 ### Gas Sponsorship
